@@ -1,19 +1,19 @@
 import type { Metadata } from "next";
-import Doctors from "@/components/sections/Doctors";
-import AppointmentCTA from "@/components/sections/AppointmentCTA";
+import TeamList from "@/components/sections/TeamList";
+import ClosingCTA from "@/components/ui/ClosingCTA";
 
 export const metadata: Metadata = {
-  title: "Doctors",
-  description:
-    "Meet the specialists at Carewell — The Dental Experts, Vengara, across general dentistry, oral surgery, periodontics, orthodontics and endodontics.",
+  title: "Our Doctors",
+  description: "Meet the dentists and specialists at Carewell — The Dental Experts, Vengara.",
   alternates: { canonical: "/doctors" },
 };
 
 export default function DoctorsPage() {
   return (
-    <div className="pt-24">
-      <Doctors />
-      <AppointmentCTA />
-    </div>
+    <>
+      <div className="pt-24" />
+      <TeamList />
+      <ClosingCTA />
+    </>
   );
 }

@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Inter, IBM_Plex_Mono } from "next/font/google";
 import { clinic } from "@/data/clinic";
-import SmoothScroll from "@/lib/animations/SmoothScroll";
 import SiteChrome from "@/components/layout/SiteChrome";
 import "./globals.css";
 
@@ -119,9 +118,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
-        <SmoothScroll>
-          <SiteChrome>{children}</SiteChrome>
-        </SmoothScroll>
+        <SiteChrome>{children}</SiteChrome>
       </body>
     </html>
   );

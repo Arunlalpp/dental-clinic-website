@@ -3,80 +3,69 @@
 @tailwind utilities;
 
 :root {
-  --paper: #f3f2ed;
-  --ink: #0d1b24;
+  --paper: #faf8f5;
+  --ink: #0e0e12;
+  --brand: #c6297e;
 }
 
 @layer base {
   html {
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
-    /* Lenis drives scroll; keep native smooth off to avoid double-easing. */
-    scroll-behavior: auto;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
   }
-
   body {
     background: var(--paper);
     color: var(--ink);
     font-family: var(--font-body), system-ui, sans-serif;
-    /* Guard against any child causing sideways scroll on mobile. */
     overflow-x: hidden;
   }
-
   h1, h2, h3 {
-    font-family: var(--font-display), Georgia, serif;
+    font-family: var(--font-display), system-ui, sans-serif;
     text-wrap: balance;
   }
-
-  /* Visible focus for keyboard users everywhere. */
   :focus-visible {
-    outline: 2px solid var(--ink);
+    outline: 2px solid var(--brand);
     outline-offset: 3px;
   }
-
   ::selection {
-    background: #155e8c;
+    background: var(--brand);
     color: #fff;
   }
 }
 
 @layer utilities {
-  /* Masks a line of text so its inner span can slide up from below. */
-  .reveal-line {
-    display: block;
-    overflow: hidden;
+  /* scroll reveal (toggled by <Reveal/>) */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+      transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    transition-delay: var(--d, 0ms);
   }
-  .reveal-line > * {
-    display: block;
+  .reveal.is-in {
+    opacity: 1;
+    transform: none;
   }
-
-  /* Hide the native cursor only when the custom cursor is active (desktop). */
-  .cursor-none,
-  .cursor-none * {
-    cursor: none;
+  /* ticker */
+  @keyframes ticker {
+    to { transform: translateX(-50%); }
   }
-}
-
-/* Lenis recommended styles */
-html.lenis,
-html.lenis body {
-  height: auto;
-}
-.lenis.lenis-smooth {
-  scroll-behavior: auto !important;
-}
-.lenis.lenis-stopped {
-  overflow: hidden;
+  .ticker-track {
+    animation: ticker 40s linear infinite;
+  }
+  .ticker:hover .ticker-track {
+    animation-play-state: paused;
+  }
 }
 
-/* Respect the OS motion preference: neutralise transforms & long transitions. */
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .ticker-track { animation: none; }
+  *, *::before, *::after {
     animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
   }
 }
