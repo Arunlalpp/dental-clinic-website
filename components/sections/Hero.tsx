@@ -3,10 +3,11 @@ import { ArrowUpRight } from "lucide-react";
 import { clinic } from "@/data/clinic";
 import Reveal from "@/components/ui/Reveal";
 import Eyebrow from "@/components/ui/Eyebrow";
+import Photo from "@/components/ui/Photo";
 
 export default function Hero() {
   return (
-    <section id="home" aria-label="Introduction" className="mx-auto flex min-h-[92svh] max-w-edge flex-col justify-end px-5 pb-16 pt-36 sm:px-8 lg:pb-24">
+    <section id="home" aria-label="Introduction" className="mx-auto flex max-w-edge flex-col px-5 pb-16 pt-32 sm:px-8 sm:pt-40 lg:pb-24">
       <Reveal>
         <Eyebrow>{clinic.tagline} · {clinic.locality}, Kerala</Eyebrow>
       </Reveal>
@@ -34,6 +35,9 @@ export default function Hero() {
           </Link>
         </Reveal>
       </div>
+      <Reveal delay={450} className="mt-14">
+        <Photo src="/images/dental/01-hero-clinic.webp" alt="A modern dental treatment room with a dentist" aspect="aspect-[4/3] sm:aspect-[21/9]" priority />
+      </Reveal>
     </section>
   );
 }

@@ -4,6 +4,7 @@ import Stats from "@/components/sections/Stats";
 import Process from "@/components/sections/Process";
 import Reveal from "@/components/ui/Reveal";
 import Eyebrow from "@/components/ui/Eyebrow";
+import Photo from "@/components/ui/Photo";
 import ClosingCTA from "@/components/ui/ClosingCTA";
 
 export const metadata: Metadata = {
@@ -41,6 +42,9 @@ export default function AboutPage() {
           ))}
         </div>
       </section>
+      <div className="mx-auto max-w-edge px-5 pb-20 sm:px-8">
+        <Photo src="/images/dental/18-dental-technology.webp" alt="Modern dental technology" aspect="aspect-[4/3] sm:aspect-[21/9]" />
+      </div>
       <Stats />
       <Process />
       <ClosingCTA />
