@@ -22,7 +22,7 @@ export default function TreatmentsPage() {
         <ul className="mt-16">
           {treatments.map((t, i) => (
             <Reveal as="li" key={t.id} delay={(i % 4) * 50} className="grid gap-3 border-t border-ink/15 py-7 last:border-b md:grid-cols-12 md:items-baseline md:gap-6">
-              <span className="font-mono text-sm text-pink md:col-span-1">{t.index}</span>
+              <span className="font-mono text-sm text-pink-deep md:col-span-1">{t.index}</span>
               <h2 className="text-2xl font-bold sm:text-3xl md:col-span-5">{t.title}</h2>
               <p className="text-ash md:col-span-4">{t.blurb}</p>
               <span className="font-mono text-eyebrow uppercase text-ash md:col-span-2 md:text-right">{t.category}</span>

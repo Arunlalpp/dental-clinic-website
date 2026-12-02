@@ -8,7 +8,7 @@ import Photo from "@/components/ui/Photo";
 export default function TeamList({ preview = false }: { preview?: boolean }) {
   const list = preview ? doctors.slice(0, 6) : doctors;
   return (
-    <section id="team" aria-label="Our team" className="border-t border-ink/10 bg-white">
+    <section id="team" aria-label="Our team" className="border-t border-ink/10 bg-band">
       <div className="mx-auto max-w-edge px-5 py-24 sm:px-8 lg:py-36">
         {preview && (
           <Reveal className="mb-16">
@@ -35,7 +35,7 @@ export default function TeamList({ preview = false }: { preview?: boolean }) {
             {list.map((d, i) => (
               <Reveal as="li" key={d.id} delay={(i % 6) * 60} className="grid grid-cols-12 items-baseline gap-4 border-t border-ink/15 py-5 last:border-b">
                 <span className="col-span-9 font-display text-xl font-semibold sm:col-span-5 sm:text-2xl">{d.name}</span>
-                <span className="col-span-3 text-right font-mono text-sm text-pink sm:order-last sm:col-span-2">{d.qualification}</span>
+                <span className="col-span-3 text-right font-mono text-sm text-pink-deep sm:order-last sm:col-span-2">{d.qualification}</span>
                 <span className="col-span-12 text-sm text-ash sm:col-span-5">
                   {d.role}
                   {d.affiliation ? ` · ${d.affiliation}` : ""}

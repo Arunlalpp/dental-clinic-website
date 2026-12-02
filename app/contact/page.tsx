@@ -15,7 +15,7 @@ export default function ContactPage() {
   return (
     <div className="pt-24">
       <section className="mx-auto max-w-edge px-5 pb-20 sm:px-8">
-        <p className="mb-6 font-mono text-eyebrow uppercase text-pink">Get in touch</p>
+        <p className="mb-6 font-mono text-eyebrow uppercase text-pink-deep">Get in touch</p>
         <h1 className="text-display-lg font-bold">
           Book your <span className="text-pink">appointment.</span>
         </h1>
