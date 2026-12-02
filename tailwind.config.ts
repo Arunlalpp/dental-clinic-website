@@ -26,20 +26,20 @@ const config: Config = {
         ink: "#212529",         // live site text colour
         "ink-soft": "#1E1E1E",    // live site footer
         band: "#F4F6F8",        // live site grey section band
-        logo: "#D8127E",        // Carewell logo magenta
+        logo: "#D8127E",        // Carewell logo pink
         paper: "#FFFFFF",         // live site page background
         white: "#FFFFFF",
         pink: {
-          50: "#FFF3ED",
-          100: "#FFE0D1",
-          200: "#FFC2A3",
-          400: "#FF7A45",       // accent on dark surfaces
-          DEFAULT: "#F14F0F",   // live site buttons & dividers
-          bright: "#FF6A2B",
-          deep: "#C43B05",      // AA-contrast for small text on light
-          900: "#4A1A05",
+          50: "#FDF0F7",
+          100: "#FADCEB",
+          200: "#F4B3D5",
+          400: "#F06BB5",       // accent on dark surfaces
+          DEFAULT: "#D8127E",   // Carewell logo pink
+          bright: "#E8248F",
+          deep: "#B80F6A",      // small text on light, comfortably AA
+          900: "#4A0A2F",
         },
-        accent: "#C43B05",
+        accent: "#A50D5E",
         ash: "#6C757D",         // live site grey
         "ash-light": "#CCCCCC",
       },
