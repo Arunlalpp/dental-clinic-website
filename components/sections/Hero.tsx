@@ -11,13 +11,10 @@ export default function Hero() {
       <Reveal>
         <Eyebrow>{clinic.tagline} · {clinic.locality}, Kerala</Eyebrow>
       </Reveal>
-      <Reveal delay={100}>
-        <h1 className="mt-6 text-display-xl font-bold">
-          Dentistry,
-          <br />
-          done with <span className="text-pink">care.</span>
-        </h1>
-      </Reveal>
+      <h1 className="mt-6 text-display-xl font-bold">
+        <span className="line-mask"><span>Dentistry,</span></span>
+        <span className="line-mask"><span style={{ "--d": "120ms" } as React.CSSProperties}>done with <span className="text-pink">care.</span></span></span>
+      </h1>
       <div className="mt-12 grid items-end gap-8 md:grid-cols-12">
         <Reveal delay={250} className="md:col-span-6">
           <p className="max-w-xl text-lg leading-relaxed text-ash sm:text-xl">

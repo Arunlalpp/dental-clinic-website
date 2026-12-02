@@ -7,7 +7,7 @@ export default function Photo({
   return (
     <figure className={className}>
       <div className={`relative ${aspect} w-full overflow-hidden rounded-2xl bg-ink/5`}>
-        <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className="object-cover" />
+        <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className="img-scroll object-cover" />
       </div>
       <figcaption className="mt-2 font-mono text-[0.65rem] uppercase tracking-[0.18em] text-ash">
         Illustrative image

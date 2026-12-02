@@ -9,9 +9,20 @@ import { navLinks } from "@/lib/constants/nav";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+  const [hidden, setHidden] = useState(false);
   const pathname = usePathname();
 
   useEffect(() => setOpen(false), [pathname]);
+  useEffect(() => {
+    let last = window.scrollY;
+    const onScroll = () => {
+      const y = window.scrollY;
+      setHidden(y > last && y > 120);
+      last = y;
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
     const esc = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
@@ -24,7 +35,8 @@ export default function Header() {
 
   return (
     <>
-      <header className="fixed inset-x-0 top-0 z-50 bg-paper/85 backdrop-blur">
+      <header className={`fixed inset-x-0 top-0 z-50 bg-paper/85 backdrop-blur transition-transform duration-500 ease-premium ${hidden && !open ? "-translate-y-full" : ""}`}>
+        <div aria-hidden className="scroll-progress absolute inset-x-0 bottom-0 h-[2px] bg-pink" />
         <div className="mx-auto flex max-w-edge items-center justify-between px-5 py-4 sm:px-8">
           <Link href="/" className="font-display text-xl font-bold tracking-tight">
             {clinic.shortName}<span className="text-pink">.</span>

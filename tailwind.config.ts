@@ -23,23 +23,23 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ink: "#0F172A",         // slate-900 — hero, primary text, dark sections
-        "ink-soft": "#1E293B",  // slate-800 — secondary dark surface
-        paper: "#F5F8FA",       // app's `canvas` — soft cool background
+        ink: "#0A0A0A",         // near-black, as the reference's #000
+        "ink-soft": "#1A1A1A",
+        paper: "#FAF8F5",         // warm off-white
         white: "#FFFFFF",
         pink: {
-          50: "#FCF2F8",
-          100: "#F8DDEC",
-          200: "#F1BBD8",
-          400: "#E16FAD",
-          DEFAULT: "#C6297E",   // app's brand-600 / manifest theme_color
-          bright: "#D84192",    // brand-500 — interactive / hover
-          deep: "#941F5E",      // brand-700 — pressed
-          900: "#4C1030",
+          50: "#FFF1EE",
+          100: "#FFDDD6",
+          200: "#FFB9AB",
+          400: "#FF6A4F",       // accent on dark surfaces
+          DEFAULT: "#EF3E23",   // reference brand orange-red
+          bright: "#FF3600",
+          deep: "#C42D14",      // AA-contrast for small text on light
+          900: "#480B01",       // reference's dark maroon
         },
-        accent: "#8A1257",      // app's `accent` — gradient endpoint only
-        ash: "#64748B",         // slate-500 — muted text, hairlines
-        "ash-light": "#CBD5E1", // slate-300
+        accent: "#C42D14",
+        ash: "#666666",         // reference grey
+        "ash-light": "#CCCCCC",
       },
       fontFamily: {
         // wired via next/font in app/layout.tsx → CSS variables
