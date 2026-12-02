@@ -89,7 +89,7 @@ export default function AppointmentForm() {
     return (
       <div
         ref={successRef}
-        className="rounded-sm border border-ink/10 bg-white px-6 py-16 text-center"
+        className="rounded-xl border border-ink/10 bg-white px-6 py-16 text-center"
       >
         <span className="mx-auto grid h-14 w-14 place-items-center rounded-full bg-pink/15 text-pink">
           <Check size={28} />
@@ -117,7 +117,7 @@ export default function AppointmentForm() {
   }
 
   const field =
-    "w-full rounded-sm border border-ink/15 bg-white px-4 py-3 text-ink outline-none transition-colors focus:border-ink";
+    "w-full rounded-xl border border-ink/15 bg-white px-4 py-3 text-ink outline-none transition-colors focus:border-ink";
   const labelCls = "mb-2 block font-mono text-eyebrow uppercase text-ash";
 
   return (

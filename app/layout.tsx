@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Inter, IBM_Plex_Mono } from "next/font/google";
 import { clinic } from "@/data/clinic";
-import SmoothScroll from "@/lib/animations/SmoothScroll";
 import SiteChrome from "@/components/layout/SiteChrome";
 import "./globals.css";
 
@@ -73,7 +72,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#C6297E", // brand magenta — matches the companion app's manifest theme_color
+  themeColor: "#EF3E23",
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover", // enables env(safe-area-inset-*) on iOS
@@ -119,9 +118,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
-        <SmoothScroll>
-          <SiteChrome>{children}</SiteChrome>
-        </SmoothScroll>
+        <SiteChrome>{children}</SiteChrome>
       </body>
     </html>
   );
