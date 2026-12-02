@@ -52,7 +52,7 @@ export default function PatientStories() {
         <Reveal delay={100} className="mt-14 grid gap-6 md:grid-cols-3">
           {["Patient reviews", "Before & after cases", "Treatment case studies"].map((t) => (
             <div key={t} className="rounded-2xl border border-dashed border-ink/25 p-7">
-              <p className="font-mono text-eyebrow uppercase text-pink">Coming soon</p>
+              <p className="font-mono text-eyebrow uppercase text-pink-deep">Coming soon</p>
               <h3 className="mt-6 text-2xl font-bold">{t}</h3>
               <p className="mt-2 text-sm text-ash">Shared here with each patient&apos;s consent.</p>
             </div>

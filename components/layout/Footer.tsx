@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">
             <p className="font-display text-3xl font-bold tracking-tight">
-              {clinic.shortName}<span className="text-pink-400">.</span>
+              {clinic.shortName}<span className="text-logo">.</span>
             </p>
             <p className="mt-2 text-white/60">{clinic.tagline}</p>
           </div>

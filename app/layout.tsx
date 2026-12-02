@@ -1,26 +1,20 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, Inter, IBM_Plex_Mono } from "next/font/google";
+import { Open_Sans, IBM_Plex_Mono } from "next/font/google";
 import { clinic } from "@/data/clinic";
 import SiteChrome from "@/components/layout/SiteChrome";
 import "./globals.css";
 
 /**
  * Type system (loaded self-hosted by next/font, no layout shift):
- *   display → Bricolage Grotesque — editorial grotesque with real character,
- *             carries the huge hero headings.
- *   body    → Inter — neutral, screen-optimised, does the reading work.
+ *   display + body → Open Sans, the live site's typeface.
  *   mono    → IBM Plex Mono — indices, eyebrows, data labels (editorial precision).
  */
-const display = Bricolage_Grotesque({
-  subsets: ["latin"],
-  variable: "--font-display",
-  display: "swap",
-});
-const body = Inter({
+const body = Open_Sans({
   subsets: ["latin"],
   variable: "--font-body",
   display: "swap",
 });
+const display = body; // live site uses Open Sans throughout
 const mono = IBM_Plex_Mono({
   subsets: ["latin"],
   weight: ["400", "500"],
@@ -72,7 +66,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#EF3E23",
+  themeColor: "#F14F0F",
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover", // enables env(safe-area-inset-*) on iOS

@@ -3,9 +3,9 @@
 @tailwind utilities;
 
 :root {
-  --paper: #faf8f5;
-  --ink: #0e0e12;
-  --brand: #ef3e23;
+  --paper: #ffffff;
+  --ink: #212529;
+  --brand: #f14f0f;
 }
 
 @layer base {

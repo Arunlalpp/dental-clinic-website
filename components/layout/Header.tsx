@@ -39,7 +39,7 @@ export default function Header() {
         <div aria-hidden className="scroll-progress absolute inset-x-0 bottom-0 h-[2px] bg-pink" />
         <div className="mx-auto flex max-w-edge items-center justify-between px-5 py-4 sm:px-8">
           <Link href="/" className="font-display text-xl font-bold tracking-tight">
-            {clinic.shortName}<span className="text-pink">.</span>
+            {clinic.shortName}<span className="text-logo">.</span>
           </Link>
           <div className="flex items-center gap-6">
             <Link
@@ -73,7 +73,7 @@ export default function Header() {
       >
         <div className="mx-auto flex w-full max-w-edge items-center justify-between px-5 py-4 sm:px-8">
           <span className="font-display text-xl font-bold">
-            {clinic.shortName}<span className="text-pink-400">.</span>
+            {clinic.shortName}<span className="text-logo">.</span>
           </span>
           <button
             type="button"

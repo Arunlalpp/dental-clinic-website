@@ -23,22 +23,24 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ink: "#0A0A0A",         // near-black, as the reference's #000
-        "ink-soft": "#1A1A1A",
-        paper: "#FAF8F5",         // warm off-white
+        ink: "#212529",         // live site text colour
+        "ink-soft": "#1E1E1E",    // live site footer
+        band: "#F4F6F8",        // live site grey section band
+        logo: "#D8127E",        // Carewell logo magenta
+        paper: "#FFFFFF",         // live site page background
         white: "#FFFFFF",
         pink: {
-          50: "#FFF1EE",
-          100: "#FFDDD6",
-          200: "#FFB9AB",
-          400: "#FF6A4F",       // accent on dark surfaces
-          DEFAULT: "#EF3E23",   // reference brand orange-red
-          bright: "#FF3600",
-          deep: "#C42D14",      // AA-contrast for small text on light
-          900: "#480B01",       // reference's dark maroon
+          50: "#FFF3ED",
+          100: "#FFE0D1",
+          200: "#FFC2A3",
+          400: "#FF7A45",       // accent on dark surfaces
+          DEFAULT: "#F14F0F",   // live site buttons & dividers
+          bright: "#FF6A2B",
+          deep: "#C43B05",      // AA-contrast for small text on light
+          900: "#4A1A05",
         },
-        accent: "#C42D14",
-        ash: "#666666",         // reference grey
+        accent: "#C43B05",
+        ash: "#6C757D",         // live site grey
         "ash-light": "#CCCCCC",
       },
       fontFamily: {

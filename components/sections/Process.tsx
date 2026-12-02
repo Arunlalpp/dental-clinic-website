@@ -17,7 +17,7 @@ export default function Process() {
       <ol className="mt-16 grid gap-10 md:grid-cols-3">
         {steps.map((s, i) => (
           <Reveal as="li" key={s.n} delay={i * 120} className="border-t-2 border-ink pt-6">
-            <span className="font-mono text-sm text-pink">{s.n}</span>
+            <span className="font-mono text-sm text-pink-deep">{s.n}</span>
             <h3 className="mt-4 text-3xl font-bold">{s.t}</h3>
             <p className="mt-3 text-ash">{s.d}</p>
           </Reveal>
