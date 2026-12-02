@@ -12,7 +12,7 @@ export default function ClosingCTA() {
           <h2 className="text-display-xl font-bold">
             So, interested?
             <br />
-            <span className="text-ink">We&apos;re ready!</span>
+            <span className="text-pink-100">We&apos;re ready!</span>
           </h2>
         </Reveal>
         <Reveal delay={150} className="mt-12 flex flex-wrap gap-4">
